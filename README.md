@@ -2,7 +2,8 @@
 
 An end-to-end data analytics pipeline that simulates a real banking transaction workflow — from raw data generation through ETL, validation, SQL analytics, and an executive Power BI dashboard.
 
-![Dashboard Preview](images/dashboard_preview.png)
+<img width="1751" height="860" alt="DashBoard" src="https://github.com/user-attachments/assets/dcbffb82-d150-4018-a403-283875994f1d" />
+
 
 ---
 

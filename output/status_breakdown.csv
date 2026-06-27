@@ -1,0 +1,4 @@
+status,txn_count,pct_of_total
+completed,28958,59.71
+pending,9834,20.28
+failed,9702,20.01

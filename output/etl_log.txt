@@ -1,0 +1,79 @@
+[26-06-15 20:29:04]=======================================================/n[26-06-15 20:29:04]  FinTrack ETL Pipeline � Starting/n[26-06-15 20:29:04]=======================================================/n[26-06-15 20:29:04]EXTRACT - Loading raw CSV files.../n[26-06-15 20:30:14]=======================================================/n[26-06-15 20:30:14]  FinTrack ETL Pipeline � Starting/n[26-06-15 20:30:14]=======================================================/n[26-06-15 20:30:14]EXTRACT - Loading raw CSV files.../n[26-06-15 20:30:14] Customers loaded  : 500rows/n[26-06-15 20:30:14] Transactions loaded : 50,000rows/n[26-06-15 20:30:14]VALIDATE - Running data quality checks.../n[26-06-15 20:32:08]=======================================================
+[26-06-15 20:32:08]  FinTrack ETL Pipeline � Starting
+[26-06-15 20:32:08]=======================================================
+[26-06-15 20:32:08]EXTRACT - Loading raw CSV files...
+[26-06-15 20:32:08] Customers loaded  : 500rows
+[26-06-15 20:32:08] Transactions loaded : 50,000rows
+[26-06-15 20:32:08]VALIDATE - Running data quality checks...
+[26-06-15 20:34:10]=======================================================
+[26-06-15 20:34:10]  FinTrack ETL Pipeline — Starting
+[26-06-15 20:34:10]=======================================================
+[26-06-15 20:34:10]EXTRACT - Loading raw CSV files...
+[26-06-15 20:34:10] Customers loaded  : 500rows
+[26-06-15 20:34:10] Transactions loaded : 50,000rows
+[26-06-15 20:34:10]VALIDATE - Running data quality checks...
+[26-06-15 20:34:10]❌ Null Dates found :490 rows
+[26-06-15 20:34:10]❌ Null amounts found :353rows
+[26-06-15 20:34:10] ❌ Negative amounts found :343 rows
+[26-06-15 20:34:10] ❌ Zero amounts found :320 rows
+[26-06-15 20:34:10] Original rows : 50,000
+[26-06-15 20:34:10] Rows removed  :1,506
+[26-06-15 20:34:10] clean rows remaining : 48,494
+[26-06-15 20:34:10] Data accuracy : 96.99%
+[26-06-15 20:34:10]  Derived columns added : year, month, quarter, day_of_week, amount_bucket
+[26-06-15 20:34:10]  Enriched with customer data : 48,494 rows
+[26-06-15 20:34:10]LOAD — Writing to DuckDB warehouse...
+[26-06-15 20:34:10]  ✅ customers table    : 500 rows loaded
+[26-06-15 20:34:10]  ✅ transactions table : 48,494 rows loaded
+[26-06-15 20:34:11]  Database saved to: data/finetrack.duckdb
+[26-06-15 20:34:11]=======================================================
+[26-06-15 20:34:11]  ✅ ETL Pipeline Complete!
+[26-06-15 20:34:11]=======================================================
+[26-06-17 15:32:12]=======================================================
+[26-06-17 15:32:12]  FinTrack ETL Pipeline — Starting
+[26-06-17 15:32:12]=======================================================
+[26-06-17 15:32:12]EXTRACT - Loading raw CSV files...
+[26-06-17 15:32:12] Customers loaded  : 500rows
+[26-06-17 15:32:12] Transactions loaded : 50,000rows
+[26-06-17 15:32:12]VALIDATE - Running data quality checks...
+[26-06-17 15:32:12]❌ Null Dates found :490 rows
+[26-06-17 15:32:12]❌ Null amounts found :353rows
+[26-06-17 15:32:12] ❌ Negative amounts found :343 rows
+[26-06-17 15:32:12] ❌ Zero amounts found :320 rows
+[26-06-17 15:32:12] Original rows : 50,000
+[26-06-17 15:32:12] Rows removed  :1,506
+[26-06-17 15:32:12] clean rows remaining : 48,494
+[26-06-17 15:32:12] Data accuracy : 96.99%
+[26-06-17 15:32:12]  Derived columns added : year, month, quarter, day_of_week, amount_bucket
+[26-06-17 15:32:12]  Enriched with customer data : 48,494 rows
+[26-06-17 15:32:12]LOAD — Writing to DuckDB warehouse...
+[26-06-17 15:32:12]  ✅ customers table    : 500 rows loaded
+[26-06-17 15:32:12]  ✅ transactions table : 48,494 rows loaded
+[26-06-17 15:32:12]  Database saved to: data/finetrack.duckdb
+[26-06-17 15:32:12]=======================================================
+[26-06-17 15:32:12]  ✅ ETL Pipeline Complete!
+[26-06-17 15:32:12]=======================================================
+[26-06-17 15:33:39]=======================================================
+[26-06-17 15:33:39]  FinTrack ETL Pipeline — Starting
+[26-06-17 15:33:39]=======================================================
+[26-06-17 15:33:39]EXTRACT - Loading raw CSV files...
+[26-06-17 15:33:39] Customers loaded  : 500rows
+[26-06-17 15:33:39] Transactions loaded : 50,000rows
+[26-06-17 15:33:39]VALIDATE - Running data quality checks...
+[26-06-17 15:33:39]❌ Null Dates found :490 rows
+[26-06-17 15:33:39]❌ Null amounts found :353rows
+[26-06-17 15:33:39] ❌ Negative amounts found :343 rows
+[26-06-17 15:33:39] ❌ Zero amounts found :320 rows
+[26-06-17 15:33:39] Original rows : 50,000
+[26-06-17 15:33:39] Rows removed  :1,506
+[26-06-17 15:33:39] clean rows remaining : 48,494
+[26-06-17 15:33:39] Data accuracy : 96.99%
+[26-06-17 15:33:39]  Derived columns added : year, month, quarter, day_of_week, amount_bucket
+[26-06-17 15:33:39]  Enriched with customer data : 48,494 rows
+[26-06-17 15:33:39]LOAD — Writing to DuckDB warehouse...
+[26-06-17 15:33:40]  ✅ customers table    : 500 rows loaded
+[26-06-17 15:33:40]  ✅ transactions table : 48,494 rows loaded
+[26-06-17 15:33:40]  Database saved to: data/finetrack.duckdb
+[26-06-17 15:33:40]=======================================================
+[26-06-17 15:33:40]  ✅ ETL Pipeline Complete!
+[26-06-17 15:33:40]=======================================================

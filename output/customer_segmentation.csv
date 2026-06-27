@@ -1,0 +1,4 @@
+account_type,num_customers,total_txns,total_value,avg_txn_value
+premium,182,17848,133312197.02,7469.31
+savings,172,16507,123599808.27,7487.72
+checking,146,14139,106087822.91,7503.21

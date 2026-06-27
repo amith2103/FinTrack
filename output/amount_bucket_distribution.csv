@@ -1,0 +1,6 @@
+amount_bucket,txn_count,total_value,pct_of_txns
+high_value,32346,322819081.51,66.7
+large,9671,33760287.5,19.94
+medium,4820,6006813.29,9.94
+small,1313,395625.23,2.71
+micro,344,18020.67,0.71

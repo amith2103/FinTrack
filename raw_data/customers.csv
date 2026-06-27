@@ -1,0 +1,501 @@
+customer_id,name,age,city,state,account_type,join_date
+CUST00001,Kimberly Baker,62,Jasonborough,South Carolina,savings,2021-09-26
+CUST00002,Jay Collins,23,Watkinsberg,Louisiana,premium,2022-09-10
+CUST00003,Jennifer Mckinney DDS,39,Mitchellville,Oregon,savings,2025-02-11
+CUST00004,James Ellis,36,South Megan,Oklahoma,savings,2024-09-23
+CUST00005,Mrs. Samantha Vaughan,28,Williamsborough,Iowa,premium,2024-09-14
+CUST00006,Mark Perez,56,South Samanthaton,Indiana,savings,2024-01-16
+CUST00007,Dawn Hall,59,Port Christopherstad,Rhode Island,checking,2024-09-22
+CUST00008,Kathy Mendoza,24,Alvaradomouth,Connecticut,savings,2022-08-18
+CUST00009,Stacey Johnson,27,Webbhaven,New York,savings,2021-11-19
+CUST00010,Christine Santana,36,North Claire,Wisconsin,premium,2023-05-21
+CUST00011,Rachel Williams,60,Matthewview,Kentucky,savings,2022-05-18
+CUST00012,Daniel Jennings,57,New Amanda,Texas,savings,2021-12-24
+CUST00013,Elizabeth Clark,63,Wrightmouth,Mississippi,premium,2023-08-24
+CUST00014,Jeanette Robertson,56,Melindatown,Georgia,checking,2024-05-04
+CUST00015,Monica Hudson,36,South Madelineside,Arizona,checking,2022-11-23
+CUST00016,Megan James,59,Alvarezville,Wisconsin,checking,2024-12-20
+CUST00017,Miranda Mills,22,East Aprilchester,Michigan,savings,2025-02-14
+CUST00018,Tyler Wood,49,Brandonburgh,New York,checking,2024-01-27
+CUST00019,Christopher Bradley,39,North Sydney,Wisconsin,savings,2024-02-29
+CUST00020,Brittany Torres,35,Lisatown,Alabama,checking,2022-09-08
+CUST00021,Jennifer Collier,28,West Timothystad,Texas,savings,2022-07-25
+CUST00022,Megan Green,46,South Joshuamouth,Montana,savings,2023-11-06
+CUST00023,Rachel Elliott,44,Jakeville,North Dakota,checking,2024-01-14
+CUST00024,Michael Hartman DDS,60,North Lauraview,Utah,checking,2022-06-28
+CUST00025,John Terry,24,South Brent,Pennsylvania,premium,2024-12-29
+CUST00026,Allison Boyd,51,West Jenniferchester,Pennsylvania,premium,2021-12-13
+CUST00027,Susan Jackson,29,Josephchester,Iowa,checking,2021-12-15
+CUST00028,Christopher Hahn,27,Russellstad,Maryland,premium,2023-12-19
+CUST00029,Angela Mitchell,40,Lukebury,Texas,premium,2023-10-10
+CUST00030,Sandra Campbell,61,New Brady,Illinois,checking,2025-05-28
+CUST00031,Amanda Lyons,58,New Theresa,New Jersey,savings,2023-02-11
+CUST00032,Charles Miller,26,Lake Timothyberg,Utah,savings,2023-05-16
+CUST00033,Janet Guerrero,64,West Brittany,Georgia,savings,2022-12-05
+CUST00034,Jill Martin,40,Lake Davidview,Pennsylvania,savings,2025-03-03
+CUST00035,Justin Wood,36,Delacruzberg,Utah,savings,2022-06-13
+CUST00036,Ethan Thomas,46,Moodyburgh,Kentucky,checking,2021-11-04
+CUST00037,John Alexander,51,Mitchellfurt,North Dakota,premium,2025-03-28
+CUST00038,Ashley Davies,45,North Todd,Louisiana,savings,2022-01-30
+CUST00039,Lindsay Johnson,45,Wayneview,Michigan,checking,2024-06-22
+CUST00040,Billy Johnson,35,Salazarfurt,Iowa,premium,2025-03-26
+CUST00041,Caleb Arnold,39,South Justinberg,Vermont,premium,2022-03-21
+CUST00042,Elizabeth Taylor,65,Batesland,Kansas,premium,2023-10-23
+CUST00043,Catherine Gomez,26,Tinabury,Michigan,premium,2022-03-16
+CUST00044,Jill Gomez,62,Gonzalezfort,Utah,savings,2023-05-05
+CUST00045,Anthony Barrett,56,Port Kevinton,Illinois,premium,2021-07-21
+CUST00046,Tracy White,37,Port Robert,Wyoming,savings,2021-09-25
+CUST00047,Melissa Hall,51,Lake Diana,Montana,checking,2022-11-15
+CUST00048,Robert Williams,39,Allenside,Arizona,premium,2023-02-20
+CUST00049,Travis Brock,57,South Shelby,Florida,savings,2023-07-06
+CUST00050,Diana Mcconnell,65,Trevorport,Georgia,checking,2021-12-09
+CUST00051,Anna Vang,25,Moseston,Texas,savings,2022-10-28
+CUST00052,Dylan Griffin,24,Port Ronald,Colorado,checking,2022-07-23
+CUST00053,Hayden Chavez,47,Lake Anna,Connecticut,checking,2025-05-08
+CUST00054,John Huffman,26,Danielschester,Florida,savings,2022-01-29
+CUST00055,Melissa Cox,58,Vasquezstad,Wyoming,premium,2021-09-21
+CUST00056,Wayne Freeman,42,Maldonadoberg,North Dakota,savings,2022-09-14
+CUST00057,David Booth,63,Tiffanymouth,Nevada,checking,2022-10-20
+CUST00058,Samuel Jenkins,47,Mendozaberg,Minnesota,premium,2025-03-31
+CUST00059,Matthew Martinez,51,Allenfort,Arizona,savings,2022-07-01
+CUST00060,Dominic Daniels,38,West Kimberlyhaven,Texas,savings,2021-12-30
+CUST00061,Amy Perez,37,Ralphland,South Carolina,premium,2023-11-19
+CUST00062,Jesse Lynch,57,Kellyville,Texas,premium,2021-12-11
+CUST00063,Heather Wheeler,38,New Alicia,Pennsylvania,premium,2021-11-26
+CUST00064,Calvin Lamb,59,West Christinamouth,New Hampshire,checking,2025-01-04
+CUST00065,Mercedes Hill DDS,59,Daviesborough,Alaska,checking,2025-03-19
+CUST00066,John Delacruz,45,Crawfordhaven,Kansas,savings,2023-10-31
+CUST00067,Gary Boyer,30,New Matthewfort,New Jersey,premium,2022-12-29
+CUST00068,Samantha Raymond,53,Port Felicia,Oklahoma,savings,2024-06-18
+CUST00069,Ryan Huynh,25,Figueroaville,South Dakota,savings,2025-03-07
+CUST00070,Daniel Boyer,31,East Pamelashire,Oregon,premium,2024-12-06
+CUST00071,Cody Watson,32,West Laurenview,Minnesota,premium,2021-12-25
+CUST00072,Courtney Perez,49,South Emily,Michigan,premium,2023-07-31
+CUST00073,Derrick Johnson,26,Robinsonside,Alaska,checking,2023-07-27
+CUST00074,Joshua Smith,46,Seanberg,North Dakota,premium,2023-09-14
+CUST00075,Donald Blackwell,51,Port Donnamouth,Alaska,premium,2022-01-07
+CUST00076,Steven Garner,38,Parsonsburgh,Ohio,premium,2023-02-17
+CUST00077,Jose Booker,22,Stephanieborough,Hawaii,premium,2022-01-26
+CUST00078,Renee Anderson,29,Connorburgh,Oklahoma,premium,2024-10-31
+CUST00079,Justin Massey,56,Lake Alejandrachester,Wisconsin,checking,2022-05-19
+CUST00080,Daniel Gordon,63,Lake Kelly,Arizona,checking,2023-09-26
+CUST00081,Elizabeth Collins,29,Wilsonborough,Missouri,checking,2021-10-18
+CUST00082,Anthony Jenkins,49,New Kentfort,South Carolina,savings,2024-09-04
+CUST00083,Eddie Chen,51,East Michaelstad,Ohio,savings,2023-01-20
+CUST00084,Samuel Terrell,38,South Jamesport,Alabama,premium,2024-09-12
+CUST00085,Thomas Church,33,Port Mary,Minnesota,premium,2023-03-08
+CUST00086,Jermaine Simpson,28,Port Lauraton,Pennsylvania,premium,2022-08-25
+CUST00087,Stephanie Peters MD,41,New Michael,North Carolina,premium,2024-02-10
+CUST00088,Levi Day,54,Eatonmouth,North Carolina,premium,2024-07-10
+CUST00089,Laura Wagner,34,Robertsside,Mississippi,savings,2023-07-19
+CUST00090,Kevin Simmons,45,Denisemouth,Idaho,savings,2024-03-28
+CUST00091,Zachary Gibson,56,North Wanda,Alaska,premium,2024-09-17
+CUST00092,Mrs. Andrea Robinson,22,Martinside,Arizona,premium,2023-06-12
+CUST00093,Carlos Hopkins,42,Lake Michelleshire,Arkansas,checking,2024-02-05
+CUST00094,Johnny Jordan,23,Port Cindyville,Colorado,savings,2025-03-04
+CUST00095,Brianna Jones,45,East Beth,Oregon,checking,2023-12-24
+CUST00096,Carla Harris,37,Port Amandaborough,West Virginia,savings,2025-03-11
+CUST00097,Brooke Torres,37,Hutchinsonview,Arkansas,premium,2022-01-21
+CUST00098,Jennifer Lutz DDS,27,Port Wesley,Kentucky,savings,2022-05-18
+CUST00099,Sarah Adams,53,Chasemouth,Connecticut,savings,2023-05-24
+CUST00100,Brooke Johnson,56,West Erin,California,savings,2023-12-23
+CUST00101,Mark Johnson,30,Sanchezshire,West Virginia,premium,2021-09-25
+CUST00102,Joseph Gardner,52,South Tiffany,Utah,premium,2022-11-04
+CUST00103,Richard Berger,32,Jamesside,Virginia,checking,2024-08-21
+CUST00104,Brandon Stewart,55,Port Stephanie,Utah,premium,2023-01-05
+CUST00105,Joseph Shaw,49,Seanhaven,Montana,savings,2021-12-12
+CUST00106,Justin Carter,56,Carlaton,New Jersey,premium,2024-04-18
+CUST00107,Christian Williamson,34,Patrickside,Montana,premium,2022-05-12
+CUST00108,Zoe Terrell,41,North Kaylaberg,Wyoming,checking,2021-12-04
+CUST00109,William Trujillo,64,Port Christian,Arkansas,premium,2024-06-30
+CUST00110,Robin Kelly,45,Barrview,Colorado,checking,2022-12-28
+CUST00111,Kelly Ward,55,Perezberg,West Virginia,checking,2022-09-20
+CUST00112,Elizabeth Mcneil,29,East Tammy,Kentucky,savings,2022-05-20
+CUST00113,Tiffany Johnson,36,Rebekahmouth,South Carolina,savings,2024-03-05
+CUST00114,Jennifer Waters,43,Millermouth,Arizona,savings,2025-05-10
+CUST00115,Miss Sophia Coffey,59,East Wendy,Arkansas,premium,2022-02-02
+CUST00116,Tiffany Browning,36,Valeriemouth,New Mexico,premium,2023-07-10
+CUST00117,Jonathon Johnson,36,Smithburgh,Wisconsin,savings,2024-06-05
+CUST00118,Walter Irwin,26,Mckayview,Missouri,premium,2024-02-19
+CUST00119,Kathleen Patrick,62,West Tinaberg,North Dakota,savings,2023-07-13
+CUST00120,Raymond Benson,36,North Johntown,Oklahoma,savings,2024-08-01
+CUST00121,Claudia Reynolds,24,Johnsonview,Vermont,checking,2021-12-09
+CUST00122,Helen Steele,26,Smithfort,Massachusetts,premium,2021-09-06
+CUST00123,Andrew Terry,37,Toddview,Pennsylvania,checking,2021-10-12
+CUST00124,Tammy Martinez,64,New Georgeview,South Dakota,checking,2022-12-15
+CUST00125,Robert Rush,35,South Jeffreytown,Arizona,premium,2023-02-25
+CUST00126,Sean Rodriguez,30,Mayerchester,Missouri,premium,2023-08-26
+CUST00127,Terri Lambert,58,Kellyview,Pennsylvania,premium,2023-10-03
+CUST00128,Crystal Gonzalez,52,East Samanthaborough,Delaware,savings,2023-01-23
+CUST00129,David Joyce,52,Meyersberg,Pennsylvania,checking,2023-06-09
+CUST00130,Brenda Zimmerman,34,South Maryfurt,New Jersey,savings,2021-09-16
+CUST00131,Catherine Anderson,28,Gentryview,Wisconsin,premium,2022-04-19
+CUST00132,Matthew Norton,49,Millermouth,New Hampshire,checking,2021-07-21
+CUST00133,Gina Brooks,49,Barneschester,Hawaii,checking,2024-10-21
+CUST00134,Nicholas Black,51,South Rachel,Alabama,premium,2025-01-14
+CUST00135,Kimberly Miller,25,East Austin,Louisiana,premium,2023-06-22
+CUST00136,Jay Bailey,63,Kellyhaven,Nebraska,premium,2023-06-30
+CUST00137,Russell Jackson,28,New Mark,Wyoming,savings,2023-03-07
+CUST00138,Keith Hartman,47,Nathanberg,Tennessee,premium,2023-10-22
+CUST00139,Andrew Savage,43,Katherineview,Vermont,savings,2022-04-15
+CUST00140,David Stone,37,Josephstad,New Jersey,savings,2023-12-09
+CUST00141,Nicholas Johnson,34,Erinburgh,Alabama,premium,2022-04-24
+CUST00142,Corey Williamson,50,New Amberchester,Florida,savings,2024-06-17
+CUST00143,Deborah Perez,49,New Joseph,Arkansas,savings,2022-01-01
+CUST00144,Stephanie Harris,39,North Saraborough,New Jersey,checking,2025-02-16
+CUST00145,Amber King,37,East Jaclynland,Louisiana,savings,2023-11-16
+CUST00146,Kenneth Jackson,50,Waltonchester,South Carolina,premium,2023-08-28
+CUST00147,Manuel Jennings,28,Phillipsberg,Alaska,savings,2022-11-04
+CUST00148,Amy Graham,63,North Carrie,Montana,premium,2024-02-23
+CUST00149,Edward Kerr,22,Port Wendyport,Wisconsin,savings,2022-12-29
+CUST00150,Regina Brooks,37,South Meghan,Colorado,savings,2024-12-22
+CUST00151,Melinda Allison,48,South Kenneth,Florida,checking,2022-11-13
+CUST00152,Margaret Taylor,52,Hollandfort,Maryland,savings,2024-02-25
+CUST00153,Brady Taylor,47,Kevinshire,New Mexico,savings,2022-03-03
+CUST00154,Cynthia Robinson,32,South Mark,North Dakota,checking,2023-01-13
+CUST00155,Lauren Roth,22,East Darrellmouth,Delaware,checking,2022-11-27
+CUST00156,Theresa Ramos,38,Juliefort,Kentucky,checking,2023-11-27
+CUST00157,Kimberly Cruz,40,Hernandezburgh,Delaware,checking,2025-03-27
+CUST00158,Bradley Mcgee,57,Lake Christopherport,Washington,premium,2024-04-30
+CUST00159,Cody Hawkins,53,Robersonland,Arizona,savings,2023-03-10
+CUST00160,Tiffany Smith,34,Leeville,Iowa,checking,2022-03-27
+CUST00161,Kristin Turner,35,West Martha,North Carolina,savings,2024-05-23
+CUST00162,Dwayne Mendez,59,Smithborough,South Dakota,premium,2022-09-20
+CUST00163,Isaiah Keller,56,Reneemouth,West Virginia,savings,2022-02-10
+CUST00164,Lindsay Hall,42,Waynetown,Oregon,savings,2023-11-26
+CUST00165,Margaret Peterson,25,Port Tony,Minnesota,premium,2021-11-04
+CUST00166,Christine Byrd,52,East Michaelbury,Mississippi,premium,2025-02-27
+CUST00167,Jonathan Daniels,55,Reyesside,Colorado,savings,2022-02-02
+CUST00168,Samantha Molina,25,New Marissa,Tennessee,premium,2024-02-05
+CUST00169,Angela Waters,27,Davisfurt,Virginia,savings,2021-09-29
+CUST00170,Peter Smith,26,Knightburgh,Arkansas,premium,2022-09-13
+CUST00171,Christopher Johnson,26,New Jennifer,New Jersey,premium,2022-02-16
+CUST00172,Scott Gilbert,37,North Rebeccaberg,Pennsylvania,checking,2024-08-10
+CUST00173,Zachary Deleon,29,Lake Lindsay,Vermont,premium,2021-10-30
+CUST00174,Michael Chambers,37,Mcdowellton,South Carolina,premium,2021-07-03
+CUST00175,Stacey Robertson,60,Newtonstad,California,savings,2024-09-22
+CUST00176,Lori Anderson,61,Jamesfort,Mississippi,savings,2024-08-25
+CUST00177,William Schneider,48,Calvinstad,Illinois,premium,2024-01-25
+CUST00178,Rachel Allison,59,Jasonburgh,Montana,premium,2024-07-15
+CUST00179,Jodi Saunders,55,West Pamela,Oregon,checking,2023-09-11
+CUST00180,Stephen Allen,38,Frankton,Kentucky,savings,2023-12-03
+CUST00181,Joshua Martinez,64,Dunnberg,Vermont,premium,2022-08-21
+CUST00182,Monica Calhoun,42,North Christopherhaven,Wyoming,savings,2022-01-15
+CUST00183,Derek Butler,38,Port Heather,New Mexico,checking,2022-12-16
+CUST00184,Rachel Smith,30,Port Cathyburgh,Rhode Island,premium,2022-05-04
+CUST00185,Joyce Bowman,63,West Devin,Mississippi,checking,2022-01-18
+CUST00186,Sandra Duncan,51,New Patrick,Maryland,checking,2024-06-03
+CUST00187,Christopher Howard,26,Ronaldhaven,Utah,savings,2025-05-20
+CUST00188,Jennifer Sparks,51,Port Calebview,Arkansas,premium,2024-08-03
+CUST00189,John Thompson,58,Valenciahaven,Rhode Island,savings,2023-11-24
+CUST00190,Matthew Gibson,26,Rogersland,South Carolina,premium,2022-05-25
+CUST00191,Robin Austin,35,North Kevin,Texas,premium,2023-05-15
+CUST00192,Nicholas Rios,38,Peterfort,Oregon,savings,2024-02-12
+CUST00193,Nathan Foster,44,South Joshuahaven,Kansas,savings,2025-05-01
+CUST00194,Melissa Martin,37,South Garrett,Indiana,checking,2022-11-06
+CUST00195,Allison Anderson,40,Colonton,Kansas,savings,2022-09-01
+CUST00196,Matthew Reed,50,West Lisaland,New York,premium,2024-05-22
+CUST00197,Julie Kirby,41,Port Jessica,New Jersey,premium,2024-06-17
+CUST00198,Laura Craig PhD,63,Michelleland,Wyoming,premium,2025-06-04
+CUST00199,April Moore,22,South Paul,Iowa,premium,2025-03-22
+CUST00200,James Ortiz,57,East Omar,Louisiana,checking,2025-03-15
+CUST00201,Caroline Ellis,64,North Melanie,Florida,savings,2022-12-23
+CUST00202,Joshua Smith,30,Lake Emilytown,Kentucky,checking,2025-03-29
+CUST00203,Nicole Werner,29,Lake Derrick,New York,savings,2021-08-03
+CUST00204,Mark Smith,57,West Camerontown,Nebraska,savings,2024-11-17
+CUST00205,Shawn Hill,39,South Shelia,Florida,checking,2024-08-27
+CUST00206,Robert Clark,60,New Jessicaberg,Illinois,savings,2021-11-18
+CUST00207,Ryan Gonzales,43,New Tristanshire,Tennessee,savings,2024-04-19
+CUST00208,Alejandro Kennedy,65,Port Rachelville,Oregon,premium,2024-05-01
+CUST00209,Cindy Garcia,38,Cindytown,Louisiana,premium,2023-12-02
+CUST00210,Anthony Quinn,53,Port Christopherbury,Ohio,checking,2022-05-26
+CUST00211,Crystal Johnson,25,East Michaelberg,Tennessee,savings,2022-12-19
+CUST00212,Jessica Smith,62,Monicamouth,Tennessee,checking,2022-01-25
+CUST00213,Katie Lopez,39,Lake Loriside,Arkansas,savings,2025-02-23
+CUST00214,Mr. Matthew Rivera,22,West Matthewfurt,Missouri,checking,2025-03-24
+CUST00215,Christian Harrington,30,Harmonhaven,Georgia,premium,2021-07-18
+CUST00216,Michael Nelson,38,Robbinsborough,Connecticut,savings,2024-08-10
+CUST00217,Mr. Andrew Smith DDS,50,Thomasside,Connecticut,premium,2024-12-06
+CUST00218,Janet Johnson,49,New Javierton,Nevada,premium,2021-09-13
+CUST00219,Rebecca Payne,22,South Ronaldfurt,Arizona,savings,2024-07-06
+CUST00220,Brenda Dyer,26,Hartmanburgh,Arizona,premium,2022-02-17
+CUST00221,Nicole Velez,31,Lake Samantha,Washington,premium,2022-02-04
+CUST00222,Jessica Dunn,24,North Juliemouth,Hawaii,checking,2025-06-06
+CUST00223,John Johnson,59,Richardport,South Dakota,premium,2025-03-22
+CUST00224,Sharon Mathis,31,Andrewland,Connecticut,checking,2022-03-23
+CUST00225,Nicole Taylor,30,West Marcusstad,South Dakota,savings,2023-04-04
+CUST00226,Heidi Thompson,41,New Judithbury,Indiana,checking,2023-02-19
+CUST00227,Carol Carson,24,Williamland,Nebraska,checking,2023-01-27
+CUST00228,Laura Klein,35,Samanthaville,South Carolina,premium,2023-04-02
+CUST00229,John Valdez,37,West Meganview,New York,premium,2022-07-24
+CUST00230,Stephanie Brown,28,North Nicholas,Rhode Island,checking,2023-05-27
+CUST00231,James Lawrence,57,Port Elizabethhaven,Indiana,checking,2022-04-12
+CUST00232,Jason Erickson,61,South Elizabeth,Michigan,premium,2021-11-30
+CUST00233,Jonathan Green,31,Chenview,Illinois,savings,2023-12-22
+CUST00234,Kristen Williams,32,North Anthonyside,Massachusetts,savings,2022-02-27
+CUST00235,Yvonne Avila,48,Zacharyport,Wyoming,savings,2025-02-19
+CUST00236,Suzanne Crane,33,Kristinmouth,Alaska,premium,2022-07-22
+CUST00237,Amy Chang,43,North Rita,New York,checking,2025-04-28
+CUST00238,Kristin Wood,64,Scottburgh,Wisconsin,premium,2022-11-17
+CUST00239,Bethany Smith,37,East Elizabethfort,Wisconsin,checking,2021-11-15
+CUST00240,Michelle Winters,32,New Ryanfurt,Montana,premium,2023-10-26
+CUST00241,Amber Hancock,28,North Christina,Washington,checking,2022-06-11
+CUST00242,Carolyn Butler,24,Calvinburgh,Maryland,checking,2024-09-19
+CUST00243,Charles Buchanan,36,Fernandezfort,Tennessee,savings,2022-10-06
+CUST00244,John Brown,51,New Anne,Louisiana,checking,2021-08-10
+CUST00245,Barbara Baker,41,East Jessicafurt,Minnesota,savings,2021-11-14
+CUST00246,Douglas Livingston,36,Lake Julia,Nebraska,savings,2025-02-07
+CUST00247,Amanda Jensen,64,Port Christinaville,Oklahoma,savings,2022-02-07
+CUST00248,Amy Murray,47,East Ericchester,North Dakota,checking,2023-07-16
+CUST00249,Brenda Garcia,39,Port Nicole,Alabama,savings,2023-06-03
+CUST00250,Brenda Larson,39,West Joanna,Ohio,checking,2024-02-05
+CUST00251,Timothy Marks,63,Blairborough,Ohio,premium,2023-02-23
+CUST00252,Paul Acosta,47,Schwartzborough,Idaho,premium,2022-02-27
+CUST00253,Christian Morrow,56,Lewischester,Texas,checking,2024-09-09
+CUST00254,Cole Holland,23,West Bethany,Alaska,savings,2024-04-18
+CUST00255,Patricia Murray,38,Brennanfort,Maine,savings,2022-06-27
+CUST00256,Cheryl Whitehead,59,Martinezport,Kansas,checking,2022-03-05
+CUST00257,Pamela Martin,24,Douglaschester,Georgia,savings,2023-02-15
+CUST00258,Alexander Miller,60,Jordanport,South Dakota,checking,2025-03-28
+CUST00259,James Flores,44,South Robertton,Missouri,premium,2024-04-06
+CUST00260,Jim Perez,42,East Patrick,Mississippi,checking,2023-01-16
+CUST00261,Ana Andrews,60,Myershaven,Arizona,premium,2024-02-09
+CUST00262,Travis Brown,29,Allisonbury,Oklahoma,checking,2022-04-14
+CUST00263,Debbie Allen,58,Cynthiabury,South Dakota,savings,2024-06-05
+CUST00264,Eddie Luna,38,Mannview,Florida,savings,2023-02-13
+CUST00265,Clifford King,49,Christopherhaven,Minnesota,savings,2023-02-26
+CUST00266,Justin Barnes,55,Lake Erinview,New Hampshire,premium,2024-11-02
+CUST00267,Barbara Bates,65,Scottchester,North Carolina,premium,2024-07-20
+CUST00268,Deborah Williams,64,New Robertmouth,Tennessee,savings,2023-05-06
+CUST00269,Angela Harris,45,Wilsonhaven,Michigan,checking,2024-07-26
+CUST00270,Brandon Ortega,26,South Bryan,Maine,premium,2021-12-22
+CUST00271,Curtis Knapp,43,Wilsonstad,Mississippi,premium,2023-01-10
+CUST00272,Nicholas Foster,42,Port Elaine,Rhode Island,premium,2022-05-03
+CUST00273,James Aguilar,29,Adamside,Missouri,premium,2024-08-14
+CUST00274,Samantha Long,41,Port Lawrence,Missouri,premium,2023-08-20
+CUST00275,Maurice Villa,41,South Dianeberg,Arizona,premium,2023-09-02
+CUST00276,William Callahan,48,North Jennifermouth,Hawaii,checking,2022-11-08
+CUST00277,Ronald Price,47,Port Jameschester,Indiana,premium,2025-02-13
+CUST00278,Caitlin Wilson,40,East Joseph,West Virginia,premium,2023-12-21
+CUST00279,Vincent Acosta,30,Montgomeryburgh,Alabama,savings,2023-05-28
+CUST00280,Caitlin Bennett,48,Lake Stacey,Missouri,premium,2024-07-14
+CUST00281,Todd Adams,46,West Michaelstad,Virginia,premium,2023-09-04
+CUST00282,Heather Wagner,33,North Susanside,Missouri,premium,2022-07-05
+CUST00283,Mark Neal,58,Tinafort,Maryland,checking,2024-11-24
+CUST00284,Michael Herrera,47,Carlfurt,New Jersey,premium,2021-09-12
+CUST00285,Linda Mcdonald,22,Kellychester,Pennsylvania,checking,2025-04-02
+CUST00286,Joseph Powell,40,Lake Dawn,West Virginia,savings,2022-08-24
+CUST00287,Sarah Kelly,49,South Martha,New York,premium,2023-08-19
+CUST00288,Kevin Shaw,60,Kevinport,West Virginia,premium,2022-07-19
+CUST00289,Jordan Thompson,42,Evansfort,Maine,checking,2023-06-07
+CUST00290,Jesse Merritt,50,Smithstad,Idaho,checking,2022-05-08
+CUST00291,Casey Curry,65,Michaelport,Nevada,savings,2025-01-15
+CUST00292,Emily Moody,54,New William,New York,checking,2024-01-31
+CUST00293,Darryl Collins IV,32,Juliefurt,Nebraska,premium,2022-01-24
+CUST00294,Shawn Crawford,27,Port Jamie,Massachusetts,checking,2023-06-06
+CUST00295,Alexis King,54,Johnsonmouth,New York,premium,2024-07-15
+CUST00296,Connie Acosta,62,Johnnyfort,Vermont,premium,2024-06-06
+CUST00297,Angel Wise,43,East Eric,Vermont,savings,2024-08-19
+CUST00298,Roy Ramirez,37,Lake Renee,Florida,premium,2024-11-21
+CUST00299,Michael Rivera,41,Pattersonchester,Oklahoma,savings,2024-07-29
+CUST00300,Isaac Bradshaw,34,Kristenbury,Connecticut,savings,2022-08-31
+CUST00301,Jennifer Parker,23,Andersonmouth,Delaware,savings,2024-05-30
+CUST00302,Michael Hughes,37,New Jerome,Idaho,checking,2023-07-11
+CUST00303,Mary Thomas,61,South Georgeland,Ohio,savings,2021-11-09
+CUST00304,Kelly Banks,51,New Susan,Ohio,checking,2025-05-12
+CUST00305,Mrs. Tracy Silva,62,East Nataliefurt,Tennessee,premium,2024-04-26
+CUST00306,Alexander Perez,34,Mayside,Alaska,premium,2025-04-16
+CUST00307,Natasha Brooks,46,South Erichaven,Wyoming,checking,2024-09-24
+CUST00308,Erin Morse,47,Lake Brianna,Massachusetts,savings,2022-10-29
+CUST00309,Nathaniel Williams,31,Peterfort,Alaska,premium,2024-10-01
+CUST00310,Dr. Jessica Wilson,22,West Charleshaven,Indiana,savings,2022-02-12
+CUST00311,Terry Richards,49,Port Samanthashire,Hawaii,savings,2022-11-17
+CUST00312,Vanessa Williams,33,New Angel,California,premium,2025-05-12
+CUST00313,Jon Schneider,55,West Caseytown,Kentucky,checking,2024-04-09
+CUST00314,Robert Reid,25,North Nathan,Montana,premium,2022-04-24
+CUST00315,Tammy Richardson,37,Michaelmouth,Michigan,savings,2021-07-22
+CUST00316,Elizabeth Brown,51,Lake Darryl,New York,savings,2024-12-11
+CUST00317,Crystal Jones,51,Santoston,Delaware,premium,2021-12-11
+CUST00318,Dawn Rodriguez,55,West Kaylaton,Alabama,premium,2022-05-23
+CUST00319,Brittany Schmitt,60,Sarahview,New Jersey,checking,2022-03-10
+CUST00320,Alexis Nelson,50,Arielport,Montana,premium,2023-07-25
+CUST00321,Brett Snyder,54,Coleview,Vermont,checking,2021-07-02
+CUST00322,Brian Perry,57,Lake Shawn,Wyoming,checking,2023-05-06
+CUST00323,Joseph Mercado,32,Andreaport,Idaho,premium,2021-07-27
+CUST00324,Sarah Hebert,52,Juliebury,Wyoming,checking,2025-04-09
+CUST00325,Alisha Simmons,38,Devonmouth,Idaho,savings,2023-07-20
+CUST00326,Sheri Cardenas,62,South Lindsayfurt,Georgia,checking,2025-06-12
+CUST00327,Karen Richards,55,Christinemouth,Nebraska,checking,2022-03-18
+CUST00328,Tonya Rios,62,Port Adam,North Dakota,savings,2021-07-01
+CUST00329,Kathryn Myers,39,Douglasfurt,Rhode Island,checking,2023-06-11
+CUST00330,Juan Anderson,26,West William,Maine,premium,2024-12-18
+CUST00331,Julian Jones,40,North Joannaland,Missouri,savings,2021-09-17
+CUST00332,Mike Moore,39,North Christophermouth,Arizona,checking,2023-09-27
+CUST00333,Lori Barrett,42,Juliabury,West Virginia,premium,2024-03-18
+CUST00334,Thomas Holden,27,Port Michael,Oregon,savings,2022-03-13
+CUST00335,Kenneth Horn,31,Robertsborough,Connecticut,savings,2025-01-12
+CUST00336,Stephen Dodson MD,46,Port Timothyborough,Kansas,premium,2024-02-19
+CUST00337,Maria Smith,31,Erikastad,South Carolina,premium,2023-12-18
+CUST00338,Susan Griffith,35,West Sarah,North Dakota,savings,2023-03-22
+CUST00339,Terry Goodman,48,Reevesmouth,North Carolina,checking,2023-02-19
+CUST00340,Sherry Richard,43,East Justin,South Dakota,premium,2022-12-20
+CUST00341,Tony Manning,51,East Joeshire,Virginia,checking,2023-10-07
+CUST00342,Chad Burke,25,Singletonstad,Idaho,savings,2024-06-03
+CUST00343,Mrs. Danielle Carrillo DVM,48,Calebland,Hawaii,checking,2021-09-24
+CUST00344,Jeffrey Mason,59,North Tammy,West Virginia,premium,2024-10-16
+CUST00345,Katherine Stevenson,23,Michaelfurt,West Virginia,premium,2023-08-28
+CUST00346,Angela Rodriguez,46,Port Timothytown,Michigan,checking,2024-02-08
+CUST00347,Elaine Castillo,22,Tateberg,Utah,checking,2023-04-15
+CUST00348,Frances Mason,41,Port Sherri,Colorado,checking,2023-10-26
+CUST00349,Jordan Petersen,48,Danielmouth,South Carolina,premium,2023-01-10
+CUST00350,Chase Rodriguez,56,Deborahland,Alabama,premium,2021-09-02
+CUST00351,Kristen Franklin DVM,36,Pottsfort,Maine,checking,2023-09-26
+CUST00352,Mark Quinn,36,West Jonathanport,Hawaii,checking,2022-11-01
+CUST00353,Mark Rice,49,Moralesfort,Washington,checking,2022-03-22
+CUST00354,Matthew Reilly DDS,23,Davidton,Wyoming,checking,2023-07-18
+CUST00355,Christina Calderon DDS,43,Paynefort,Montana,premium,2023-08-23
+CUST00356,Yvonne Keller,65,North Gary,Indiana,checking,2022-09-20
+CUST00357,Glenn Clark,32,North Melissaton,New York,checking,2024-03-10
+CUST00358,Perry Cruz,30,South Tara,Pennsylvania,premium,2022-11-30
+CUST00359,Melinda Pena,56,North Daleview,Maine,savings,2025-01-11
+CUST00360,Veronica Powers,47,West Charlesburgh,Maryland,premium,2022-11-26
+CUST00361,Nicholas Austin,58,Lake Michaelfurt,Arkansas,premium,2024-10-05
+CUST00362,Claudia Lewis,23,Matamouth,Maryland,savings,2022-11-20
+CUST00363,Russell Rivera,63,Kevinhaven,Georgia,checking,2021-10-04
+CUST00364,Andrea Edwards,30,New Karen,Iowa,checking,2023-08-18
+CUST00365,Michael Clark,33,Bakerland,North Carolina,savings,2022-12-27
+CUST00366,Travis Hicks,38,Pinedamouth,Texas,checking,2022-01-22
+CUST00367,Mrs. Nicole Walsh,42,Dustinmouth,New Mexico,savings,2022-09-12
+CUST00368,Thomas Frederick,51,Codyview,Arizona,checking,2023-10-07
+CUST00369,Brandi Perkins,43,Molinaside,Indiana,checking,2023-06-22
+CUST00370,Beverly Blankenship,39,Martinfort,Rhode Island,checking,2025-05-07
+CUST00371,Brian Bradley MD,38,Clarkland,North Carolina,savings,2021-10-28
+CUST00372,Edward Mosley,52,North Karahaven,South Carolina,savings,2023-09-10
+CUST00373,Katherine Proctor,56,North Courtney,West Virginia,savings,2024-01-28
+CUST00374,Derek Moore,44,Port Kellymouth,Utah,savings,2022-10-30
+CUST00375,Erica Davis,63,Patrickton,Virginia,savings,2022-09-21
+CUST00376,Alexis Mejia,63,Richardfurt,Arizona,savings,2024-06-28
+CUST00377,Jasmine Austin,23,North Robert,Washington,savings,2022-05-21
+CUST00378,Jack Jacobson,34,East Melissa,Iowa,savings,2024-07-04
+CUST00379,Thomas Hernandez,61,North Tiffany,Iowa,savings,2023-07-01
+CUST00380,Michael Estrada,37,East Matthew,Pennsylvania,savings,2022-01-11
+CUST00381,Holly Frazier,52,East Michaelton,Oklahoma,premium,2022-01-31
+CUST00382,Eric Owens,29,New Erica,Idaho,premium,2024-01-01
+CUST00383,James Humphrey,35,Karenland,California,checking,2022-07-06
+CUST00384,Stephen Oconnor,38,Samanthaport,Connecticut,checking,2024-03-01
+CUST00385,Debra Clark,32,Lake Catherine,California,premium,2024-09-30
+CUST00386,Melanie Freeman,60,Petersonshire,Michigan,premium,2022-05-16
+CUST00387,Leslie Martinez,29,East Greg,California,savings,2021-10-28
+CUST00388,Dustin Estrada,41,Moorechester,Connecticut,savings,2022-08-29
+CUST00389,Linda Pugh,59,East Brandonborough,Mississippi,savings,2025-05-29
+CUST00390,Lauren Morgan,41,Haleyland,Minnesota,premium,2024-02-04
+CUST00391,Thomas Diaz,65,Charleston,Maine,checking,2024-04-28
+CUST00392,Christina Mclaughlin,47,New Courtneyberg,Maine,premium,2021-07-25
+CUST00393,Sandra Adkins,34,Lake Carolshire,Delaware,savings,2025-04-27
+CUST00394,Julie Parks,59,Jonathonburgh,Mississippi,premium,2021-12-10
+CUST00395,Kimberly Pitts,62,Kennethstad,Kansas,savings,2022-07-23
+CUST00396,Andrew Martin,28,West Jared,Alaska,premium,2025-01-17
+CUST00397,Adam Estrada,41,Lake Julie,Virginia,premium,2022-07-08
+CUST00398,Mary Harris,60,South Amyhaven,Delaware,savings,2022-07-12
+CUST00399,Kevin Kennedy,58,North William,Colorado,savings,2024-12-12
+CUST00400,Christina Carpenter,44,South Kathrynville,Wisconsin,premium,2024-08-26
+CUST00401,Megan Johnson,49,Robertfort,Iowa,premium,2025-01-03
+CUST00402,Dale Rodriguez,45,Changburgh,Colorado,savings,2022-10-20
+CUST00403,Monica Hansen,54,West Monicashire,Massachusetts,premium,2022-04-26
+CUST00404,Brian Whitehead,43,Kington,Ohio,savings,2024-07-01
+CUST00405,Brian Hall,48,Lake Craigside,Vermont,checking,2024-06-16
+CUST00406,Leah Reid,28,Bruceton,Minnesota,checking,2024-12-20
+CUST00407,Joshua Santiago,45,South Larry,Montana,premium,2021-09-28
+CUST00408,Heather Gilbert,51,Roseland,Nevada,premium,2021-10-25
+CUST00409,Joyce Jones,31,Port Kevin,Virginia,checking,2024-09-15
+CUST00410,Samuel Parker,33,New Yvonneland,Kentucky,premium,2025-04-28
+CUST00411,James Williams,55,New Jenny,Montana,premium,2024-12-09
+CUST00412,Angela Garcia,39,Herreraton,Arkansas,premium,2023-08-31
+CUST00413,Bradley Thomas,56,New Veronica,Oregon,checking,2022-08-01
+CUST00414,Anthony Evans,51,South Theodorefurt,Rhode Island,checking,2022-05-14
+CUST00415,Richard Le,59,Port Patriciaberg,West Virginia,checking,2025-01-29
+CUST00416,Diane Lee,42,Karishire,Colorado,savings,2021-09-06
+CUST00417,Brandon Morgan,27,New Saraside,Missouri,checking,2025-05-18
+CUST00418,Eric Boyle Jr.,50,Morrisview,Nebraska,savings,2021-07-24
+CUST00419,Jennifer Allen,51,East Elizabethshire,North Dakota,premium,2022-03-27
+CUST00420,Jean Hickman,61,East Omar,Florida,premium,2023-01-27
+CUST00421,Juan Rosario,46,Margarethaven,Colorado,checking,2025-03-12
+CUST00422,Dorothy Johnson,23,Victoriaside,Minnesota,checking,2024-03-18
+CUST00423,Timothy Parsons,42,Figueroatown,Alaska,savings,2023-03-31
+CUST00424,Vincent Dickson,53,Markborough,Nevada,savings,2023-12-02
+CUST00425,Tyler Clarke,44,East Randyville,North Dakota,checking,2023-01-07
+CUST00426,Courtney Lindsey,43,South Gregoryside,Minnesota,checking,2021-08-30
+CUST00427,Tyler Washington,60,West Michaelburgh,Alaska,premium,2024-03-28
+CUST00428,Ralph Estrada,39,South Sarahburgh,Florida,premium,2023-12-07
+CUST00429,Phillip Smith,22,West Brenda,Iowa,premium,2023-03-28
+CUST00430,Scott Conrad,34,Kimberlyborough,Nevada,savings,2024-05-26
+CUST00431,Maria Mckinney,37,Johnnyborough,Montana,premium,2024-10-30
+CUST00432,Julie Melton,48,Ramostown,Kentucky,checking,2022-02-15
+CUST00433,Andrew Hart,57,Davidport,North Carolina,savings,2022-12-21
+CUST00434,Wayne Wright,52,Evansmouth,West Virginia,premium,2025-03-22
+CUST00435,Glenda Munoz,53,North Carlyfort,Ohio,checking,2022-05-13
+CUST00436,Nicholas Davis,23,Lisahaven,Wyoming,savings,2025-02-11
+CUST00437,Julie Mcdonald,40,New Stephanieberg,Florida,savings,2023-05-14
+CUST00438,Johnny Hernandez,47,East Bryanburgh,Georgia,premium,2022-04-10
+CUST00439,Brianna Thompson,37,East Amandaview,Pennsylvania,checking,2022-04-05
+CUST00440,Daniel Washington,64,Richardborough,Hawaii,premium,2023-01-24
+CUST00441,Madison Franklin,45,Port Lauraport,Tennessee,checking,2022-06-17
+CUST00442,Sarah Gibson,57,New Amyshire,Alabama,premium,2024-06-03
+CUST00443,Angela Acosta,44,Andreaville,Nebraska,checking,2023-11-27
+CUST00444,Laura Clark,57,Lake Linda,New York,checking,2022-09-18
+CUST00445,Jason Burton,44,Brownside,Ohio,premium,2024-11-19
+CUST00446,Robert Garcia,51,North Stephen,Ohio,checking,2024-05-25
+CUST00447,Scott Fitzgerald,41,Bethanyborough,Idaho,checking,2021-09-19
+CUST00448,Amanda Wood,36,North Barryberg,New Mexico,savings,2023-10-08
+CUST00449,Amy Powell,34,Taylormouth,New Hampshire,checking,2022-03-11
+CUST00450,Shawn Valdez,29,Adkinsbury,Iowa,premium,2022-10-19
+CUST00451,Cody Mejia,56,Lake Claudiatown,Nebraska,premium,2024-07-17
+CUST00452,Krystal Solomon,33,East Michaelport,Utah,savings,2022-06-05
+CUST00453,Mrs. Lisa Newton,35,Melodyfurt,Alaska,premium,2021-07-12
+CUST00454,Lisa Martin,52,Michaelburgh,Alaska,checking,2023-10-25
+CUST00455,Lindsey Sutton,59,Johnsonmouth,Nevada,premium,2023-02-18
+CUST00456,Michael Olsen,60,North Jesus,Pennsylvania,checking,2024-11-07
+CUST00457,Steven Jackson,28,Michaelbury,Illinois,savings,2024-07-19
+CUST00458,Benjamin Sanchez,40,Lake Mistyborough,West Virginia,savings,2024-05-22
+CUST00459,Roger Matthews,45,New Emily,Hawaii,savings,2023-12-27
+CUST00460,Crystal Taylor,41,West Christine,Rhode Island,savings,2022-02-11
+CUST00461,Jamie Cooper,56,Pamelaberg,Vermont,savings,2022-05-10
+CUST00462,Crystal Walsh,39,Frostport,Louisiana,savings,2023-01-07
+CUST00463,Joann Adams,25,East Sharon,Maine,premium,2023-10-03
+CUST00464,Matthew Barr,40,North Evan,Utah,premium,2023-02-07
+CUST00465,Ms. Tammy Lane,30,Mooreville,South Dakota,premium,2023-08-16
+CUST00466,Shelly Grant,53,Jordanmouth,South Carolina,savings,2024-09-02
+CUST00467,Susan Porter,22,Jameschester,Idaho,premium,2021-08-21
+CUST00468,Teresa Espinoza,40,North Gregory,Oregon,checking,2025-02-12
+CUST00469,Harold Martinez,52,New Samanthashire,Connecticut,checking,2024-03-19
+CUST00470,Derrick Conner,43,South Kenneth,Missouri,savings,2023-04-08
+CUST00471,Natasha Boyd,25,North Reginachester,Iowa,checking,2022-07-11
+CUST00472,Phillip Gray,52,Krystalhaven,Minnesota,savings,2024-11-16
+CUST00473,Joseph Miller,26,New Henrymouth,Wisconsin,checking,2022-05-20
+CUST00474,Makayla Wells,53,Davidville,Illinois,savings,2025-06-10
+CUST00475,Whitney Mathis,58,North Randallville,Alaska,premium,2022-11-08
+CUST00476,Michelle Ball,65,Smithland,New York,savings,2022-09-14
+CUST00477,Jason Miranda,31,Thompsonport,Missouri,savings,2022-08-31
+CUST00478,Matthew Smith,58,Lake Robert,Massachusetts,checking,2022-09-27
+CUST00479,Harold Chen,27,Lake Robert,Oklahoma,savings,2023-07-24
+CUST00480,Melinda Harris,29,South Tonyamouth,Vermont,premium,2024-06-11
+CUST00481,Joseph Burke,48,Kristintown,Alabama,premium,2024-03-24
+CUST00482,John Davis,60,Port Kennethmouth,West Virginia,premium,2022-11-27
+CUST00483,Lisa Lewis,36,North Sarastad,Ohio,premium,2025-02-14
+CUST00484,Shirley Mercado,46,East Christopher,Tennessee,checking,2023-09-26
+CUST00485,Kelly Petersen,50,West Kathryn,Michigan,checking,2024-07-03
+CUST00486,Stephanie Sellers,59,New Suzanne,Florida,checking,2024-08-03
+CUST00487,Jeffrey Davis,41,Westport,New Hampshire,premium,2023-11-06
+CUST00488,Shelley Norman,61,Deanberg,Louisiana,savings,2024-03-21
+CUST00489,Donna Montgomery,61,Lake Samanthaville,Idaho,premium,2024-12-10
+CUST00490,John Johnson,28,Jasonport,West Virginia,savings,2022-02-24
+CUST00491,Tanya Butler MD,62,South Angelaport,Tennessee,savings,2021-06-23
+CUST00492,Lisa Parks,38,Kellychester,Virginia,premium,2021-08-13
+CUST00493,Jordan Morgan,27,North Juliefort,Connecticut,savings,2023-01-03
+CUST00494,Lisa Nicholson,37,Grayhaven,Alabama,savings,2022-02-13
+CUST00495,Samuel Gamble Jr.,57,Lake Randy,Georgia,savings,2025-03-13
+CUST00496,Anne Morris,32,Richardsonview,Georgia,savings,2021-07-19
+CUST00497,Angela Kent,48,New Steven,Hawaii,checking,2021-11-17
+CUST00498,Mr. William Ellis,60,Hendersonmouth,California,checking,2024-04-06
+CUST00499,Lori Foster,40,Wangmouth,Kentucky,savings,2022-01-11
+CUST00500,Paul Smith,36,Harryhaven,Virginia,checking,2023-06-12
